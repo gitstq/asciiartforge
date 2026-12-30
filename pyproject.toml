@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asciiartforge"
+version = "0.1.0"
+description = "Convert PGM/PPM/BMP images to ASCII art (zero dependencies)"
+readme = "README.en.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["ascii-art", "pgm", "ppm", "bmp", "terminal"]
+
+[project.scripts]
+asciiartforge = "asciiartforge:main"
+
+[tool.setuptools]
+py-modules = ["asciiartforge"]

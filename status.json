@@ -1,0 +1,11 @@
+{
+  "name": "AsciiArtForge",
+  "slug": "asciiartforge",
+  "topic": "图片转 ASCII 艺术",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 35,
+  "tests_total": 35,
+  "updated_at": "2026-12-30T11:26:42+08:00",
+  "note": "去重：GitHub 无 asciiartforge 精确名仓库，近名 ascii-forge/ascii-forger，保留原名"
+}
